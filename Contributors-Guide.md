@@ -6,17 +6,19 @@ The preferred way to contribute to riskpy is to fork the main repository on GitH
 
 2. Clone this copy to your local disk:
 
-   > $ git clone git@github.com:YourLogin/scikit-learn.git
-   > $ cd scikit-learn
+   > $ git clone git@github.com:YourLogin/riskpy.git
+   > $ cd riskpy
 3. Create a branch to hold your changes:
 
    > $ git checkout -b my-feature  
+   
    and start making changes. Never work in the master branch!
 
 4. Work on this copy on your computer using Git to do the version control. When you're done editing, do:
 
    > $ git add modified_files
    > $ git commit
+   
    to record your changes in Git, then push them to GitHub with:
 
    > $ git push -u origin my-feature
